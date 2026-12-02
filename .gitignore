@@ -28,3 +28,4 @@ terraform/tfplan
 Thumbs.db
 .vscode/
 .idea/
+dist/

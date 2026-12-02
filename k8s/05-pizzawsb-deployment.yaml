@@ -35,8 +35,8 @@ spec:
                 topologyKey: kubernetes.io/hostname
       containers:
         - name: pizzawsb-web
-          image: pizzawsb:latest
-          imagePullPolicy: IfNotPresent
+          image: ghcr.io/eaziokolie/pizzawsb:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 8000
               name: http
