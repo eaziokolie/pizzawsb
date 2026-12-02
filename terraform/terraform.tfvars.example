@@ -1,0 +1,17 @@
+# Copy this file to terraform.tfvars and fill in your real values.
+# NEVER commit terraform.tfvars to Git or include it in the Moodle .zip submission.
+
+render_api_key  = "rnd_REPLACE_WITH_YOUR_RENDER_API_KEY"
+render_owner_id = "usr-REPLACE_WITH_YOUR_RENDER_OWNER_ID"
+
+project_prefix   = "pizzawsb-lab"
+region           = "frankfurt"
+db_plan          = "free"
+web_plan         = "free"
+postgres_version = "16"
+
+ghcr_image_url = "ghcr.io/REPLACE_WITH_YOUR_GITHUB_USERNAME/pizzawsb"
+ghcr_image_tag = "latest"
+
+app_version    = "1.0.0"
+banner_message = "PizzaWSB provisioned with Terraform on Render!"
